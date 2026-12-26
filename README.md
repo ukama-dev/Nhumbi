@@ -22,7 +22,7 @@ A click on a row opens the item on the normal buy page. Nhumbi never buys anythi
 You need [Auctionator](https://www.curseforge.com/wow/addons/auctionator) and
 [Pawn](https://www.curseforge.com/wow/addons/pawn).
 
-Download [Nhumbi-1.0.0.zip](https://github.com/ukama-dev/Nhumbi/raw/main/Nhumbi-1.0.0.zip) and unpack it into `World of Warcraft/_forever_/Interface/AddOns`.
+Click the zip in the file list above, download it and unpack it into `World of Warcraft/_forever_/Interface/AddOns`.
 
 At the auction house, open the "Upgrade" tab and pick the Pawn scale for your spec at the top left.
 
